@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Fellow Response Letter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+
+    <div class="buttons">
+        <button onclick="desktopView()">Desktop View</button>
+        <button onclick="mobileView()">Mobile View</button>
+    </div>
+
+    <div class="preview desktop" id="preview">
+
+        <div class="letter">
+            <div class="header">
+                <h2>Green Valley University</h2>
+                <p>Department of Computer Science</p>
+            </div>
+
+            <p class="date">18 June 2026</p>
+
+            <p>Dear Mr./Ms. Alex Johnson,</p>
+
+            <p>
+                Thank you for your interest in pursuing a Ph.D. degree at Green Valley University.
+                I am pleased to inform you that we have received your application for admission.
+            </p>
+
+            <p>
+                Your academic achievements and research interests are highly appreciated.
+                Your background aligns well with the ongoing research activities in our department.
+            </p>
+
+            <p>
+                We encourage you to continue with the admission process and submit any additional
+                documents required by the Graduate Studies Office.
+            </p>
+
+            <p>
+                I look forward to the possibility of working with you and wish you success in your
+                academic endeavors.
+            </p>
+
+            <div class="closing">
+                <p>Sincerely,</p>
+                <p><strong>Dr. Emily Carter</strong></p>
+                <p>Research Fellow</p>
+                <p>Department of Computer Science</p>
+                <p>Green Valley University</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function desktopView() {
+            document.getElementById("preview").className = "preview desktop";
+        }
+
+        function mobileView() {
+            document.getElementById("preview").className = "preview mobile";
+        }
+    </script>
+
+</body>
+</html>
